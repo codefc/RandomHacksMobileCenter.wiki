@@ -1,0 +1,1 @@
+Conforme apresentado no tópico [[haa|Aplicativo ou Organização]]
